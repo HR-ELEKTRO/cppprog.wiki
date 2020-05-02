@@ -1,42 +1,15 @@
-# Welcome
+# Dictaat Objectgeoriënteerd Programmeren in C++ 
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
+![image-20200502193855652](\image-20200502193855652.png)
 
-## Wiki features
+Er zijn twee versies van dit dictaat beschikbaar:
 
-This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax. The [MarkDownDemo tutorial](https://bitbucket.org/tutorials/markdowndemo) shows how various elements are rendered. The [Bitbucket documentation](https://confluence.atlassian.com/x/FA4zDQ) has more information about using a wiki.
+- [Dictaat_OPinCpp.pdf](https://bitbucket.org/HR_ELEKTRO/cppprog/wiki/Dictaat_OPinCpp.pdf) om dubbelzijdig af te drukken.
+- [Dictaat_OPinCpp_ebook.pdf](https://bitbucket.org/HR_ELEKTRO/cppprog/wiki/Dictaat_OPinCpp_ebook.pdf) om online te bekijken of als ebook te lezen.
 
-The wiki itself is actually a git repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
+![Creative Commons-Licentie](http://i.creativecommons.org/l/by-nc-sa/3.0/nl/88x31.png)Het dictaat *Objectgeoriënteerd Programmeren in C++* van [Harry Broeders](http://www.hc11.demon.nl/)  is in licentie gegeven volgens een [Creative Commons Naamsvermelding-NietCommercieel-GelijkDelen 3.0 Nederland-licentie](http://creativecommons.org/licenses/by-nc-sa/3.0/nl/). 
 
-Go ahead and try:
+De LaTeX source code van dit dictaat kun je vinden in het git-repository https://bitbucket.org/HR_ELEKTRO/cppprog/src.
 
-```
-$ git clone https://bitbucket.org/HR_ELEKTRO/cppprog.git/wiki
-```
+Dit dictaat is zoals alle mensenwerk niet foutloos,  verbeteringen en suggesties zijn altijd welkom! Maak als je mij feedback wilt geven een [issue](https://bitbucket.org/HR_ELEKTRO/cppprog/issues) aan.
 
-Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
-
-## Syntax highlighting
-
-
-You can also highlight snippets of text (we use the excellent [Pygments][] library).
-
-[Pygments]: http://pygments.org/
-
-
-Here's an example of some Python code:
-
-```
-#!python
-
-def wiki_rocks(text):
-    formatter = lambda t: "funky"+t
-    return formatter(text)
-```
-
-
-You can check out the source of this page to see how that's done, and make sure to bookmark [the vast library of Pygment lexers][lexers], we accept the 'short name' or the 'mimetype' of anything in there.
-[lexers]: http://pygments.org/docs/lexers/
-
-
-Have fun!

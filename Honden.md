@@ -2,7 +2,7 @@
 
 Op deze pagina vind je enkele extra voorbeelden over overerving en polymorfisme. Deze voorbeelden zijn bedoeld om je een beter begrip te geven van deze lastige onderwerpen. Deze voorbeelden zijn echter niet praktisch toepasbaar. Als je op zoek bent naar meer praktische voorbeelden uit de Elektrotechniek, zie dan [paragraaf 4.7](Dictaat_OPinCpp_ebook.pdf#section.4.7) en [paragraaf 4.8](Dictaat_OPinCpp_ebook.pdf#section.4.8) van het dictaat. 
 
-## [Voorbeeld 1](../progs/Honden1.cpp)
+## [Voorbeeld 1](../src/master/progs/Honden1.cpp)
 
 Laten we eerst een eenvoudige UDT (User-defined Data Type) `Hond` definiëren:
 
@@ -141,7 +141,7 @@ Vragen:
 
 - Wat is de betekenis van `const` achter de declaratie van de memberfunctie `blaf`? Antwoord: zie [dictaat paragraaf 2.9](Dictaat_OPinCpp_ebook.pdf#section.2.9).
 
-## [Voorbeeld 2](../progs/Honden2.cpp) 
+## [Voorbeeld 2](../src/master/progs/Honden2.cpp) 
 
 We gaan het programma uitbreiden. Er komt een nieuwe soort hond bij: de teckel. Een `Teckel` is een `Hond` dus je kunt overerving, zie [dictaat hoofdstuk 4](Dictaat_OPinCpp_ebook.pdf#chapter.4), toepassen: 
 
@@ -260,7 +260,7 @@ Helaas, Fikkie is gestorven.
 
 Je ziet dat vanuit de destructor van de derived class `Teckel` automatisch de destructor van de base class `Hond` wordt aangeroepen. Zie [dictaat paragraaf 5.4](Dictaat_OPinCpp_ebook.pdf#section.5.4).
 
-## [Voorbeeld 3](../progs/Honden3.cpp)
+## [Voorbeeld 3](../src/master/progs/Honden3.cpp)
 
 In het voorgaande voorbeeld heb je gezien dat als je de **gewone** memberfunctie `blaf` aanroept via een `Hond*` dat dan altijd de functie `Hond::blaf` wordt aangeroepen. Ook als de pointer naar een `Teckel` wijst! De compiler vertaalt de aanroep gewoon naar een "jump to subroutine" in machine code. En de aanroep komt dus altijd bij dezelfde code uit. Dit wordt *compile-time binding* of ook wel *static binding* genoemd. Dat is natuurlijk niet de bedoeling: een teckel moet altijd blaffen als een teckel. 
 
@@ -337,7 +337,7 @@ Conclusies:
 - De destructor van een base class moet altijd `virtual` zijn, zie [dictaat paragraaf 5.5](Dictaat_OPinCpp_ebook.pdf#section.5.5). 
 - Alleen memberfuncties die in de base class `virtual` zijn gedeclareerd kun je in een afgeleide class opnieuw definiëren (*overridden*). Een gewone memberfunctie kun je ook wel opnieuw definiëren (dat heet dan *overloaden*) maar dat moet je **niet** doen omdat polymorfisme alleen maar werkt bij `virtual` memberfuncties, zie [dictaat paragraaf 18.1](Dictaat_OPinCpp_ebook.pdf#section.18.1).
 
-## [Voorbeeld 4](../progs/Honden4.cpp)
+## [Voorbeeld 4](../src/master/progs/Honden4.cpp)
 
 Als je een virtuele memberfunctie override dan moeten de naam, de types van de parameters en het al dan niet `const` zijn, exact hetzelfde zijn. Als er een verschil is dan krijg je er 'gewoon' een nieuwe memberfunctie bij. Als je de class `Teckel` bijvoorbeeld als volgt definieert:
 
@@ -388,7 +388,7 @@ Conclusie:
 
 - Als je een functie wilt overridden, dan is het verstandig om het woordje `override` achter de functie te plaatsen zodat de compiler controleert of je wel echt aan het overridden bent, zie [dictaat paragraaf 18.3](Dictaat_OPinCpp_ebook.pdf#section.18.3). 
 
-## [Voorbeeld 5](../progs/Honden5.cpp) 
+## [Voorbeeld 5](../src/master/progs/Honden5.cpp) 
 
 Als een uitbreiding op het bovenstaande voorbeeld kun je het type `Sint_bernard` definiëren. Een `Sint_bernard` **is een** `Hond` en een `Sint_bernard` **heeft een** `Whisky_vat`. 
 
@@ -515,7 +515,7 @@ Uitvoer:
 WOEF WOEF
 ```
 
-## [Voorbeeld 6](../progs/Honden6.cpp)
+## [Voorbeeld 6](../src/master/progs/Honden6.cpp)
 
 In het vorige voorbeeld heb je gezien dat het gebruik van objecten van een base class tot problemen leidt (slicing problem). Deze problemen kun je voorkomen door de Base class **abstract** te maken, zie [dictaat paragraaf 4.4](Dictaat_OPinCpp_ebook.pdf#section.4.4). Dat doe je door 1 of meerdere functies wel te declareren maar niet te definiëren. Je moet dan wel aangeven dat de definitie niet gewoon vergeten is maar dat je die bewust hebt weggelaten door =0 achter de memberfunctie te plaatsen. Z'n memberfunctie wordt een abstracte of ook wel **pure virtual** memberfunctie genoemd. Als je een concrete afgeleide class wilt declareren dan moet je in die class alle abstracte functies uit de base class overridden. 
 
@@ -563,7 +563,7 @@ Conclusies:
 - Maak base classes abstract door één of meer van de virtual memberfuncties *pure virtual* te maken. Dit voorkomt het slicing problem, zie [dictaat paragraaf 18.6](Dictaat_OPinCpp_ebook.pdf#section.18.6). 
 - Een pointer naar een object en een reference naar een object kan polymorf zijn een gewoon objecten niet! 
 
-## [Voorbeeld 7](../progs/Honden7.cpp)
+## [Voorbeeld 7](../src/master/progs/Honden7.cpp)
 
 In dit voorbeeld laat ik je zien hoe je polymorfisme kan gebruiken. Ik definieer dat een roedel honden bestaat uit een groep honden die van verschillende soorten kunnen zijn, zie eventueel [dictaat paragraaf 18.7](Dictaat_OPinCpp_ebook.pdf#section.18.7). 
 
@@ -611,9 +611,9 @@ Vraag:
       r.blaf_allemaal();
   ```
 
-## [Voorbeeld 8](../progs/Honden8.cpp)
+## [Voorbeeld 8](../src/master/progs/Honden8.cpp)
 
-In [voorbeeld 5](../progs/Honden5.cpp) heb je een `Sint_bernard` gezien die altijd een `Whisky_vat` om zijn nek heeft. In dit voorbeeld maken we een ` Sint_bernard` die *0 of 1* `Wisky_vat` om zijn nek heeft. 
+In [voorbeeld 5](../src/master/progs/Honden5.cpp) heb je een `Sint_bernard` gezien die altijd een `Whisky_vat` om zijn nek heeft. In dit voorbeeld maken we een ` Sint_bernard` die *0 of 1* `Wisky_vat` om zijn nek heeft. 
 
 ```C++
 class Sint_bernard: public Hond {
@@ -726,7 +726,7 @@ int main() {
 }
 ```
 
-## [Voorbeeld 9](../progs/Honden9.cpp)
+## [Voorbeeld 9](../src/master/progs/Honden9.cpp)
 
 In het vorige voorbeeld hebben we een zogenoemde 'nacked' pointer gebruikt en daar hebben we vervolgens met `new` een `Wisky_vat` aan toegekend. We moeten er dan zelf aan denken om `delete` aan te roepen als de destructor van `Sint_bernard`. Het is beter om een zogenoemde *smart pointer* te gebruiken in plaats van een nacked pointer, zie [dictaat paragraaf 5.2](Dictaat_OPinCpp_ebook.pdf#section.5.2). In dit geval kunnen we een `unique_pointer` gebruiken. Het is dan niet meer nodig om er aan te denken om `delete` aan te roepen, dat doet de smart pointer namelijk zelf. Als we gebruik maken van de functie `make_unique`, dan is het ook niet meer nodig om zelf `new` aan te roepen, zie eventueel [dictaat paragraaf 5.6](Dictaat_OPinCpp_ebook.pdf#section.5.6).
 
@@ -789,18 +789,18 @@ void Sint_bernard::help() {
 
 Vragen: 
 
-* De uitvoer van [Honden9.cpp](../progs/Honden9.cpp) wijkt een heel klein beetje af van de uitvoer van [Honden8.cpp](../progs/Honden8.cpp). Verklaar dit verschil. 
+* De uitvoer van [Honden9.cpp](../src/master/progs/Honden9.cpp) wijkt een heel klein beetje af van de uitvoer van [Honden8.cpp](../src/master/progs/Honden8.cpp). Verklaar dit verschil. 
 
 ## Source code van alle voorbeelden. 
 
 Alle source codes kun je hier downloaden: 
 
-- Voorbeeld 1: [Honden1.cpp](../progs/Honden1.cpp) 
-- Voorbeeld 2: [Honden2.cpp](../progs/Honden2.cpp) 
-- Voorbeeld 3: [Honden3.cpp](../progs/Honden3.cpp) 
-- Voorbeeld 4: [Honden4.cpp](../progs/Honden4.cpp) 
-- Voorbeeld 5: [Honden5.cpp](../progs/Honden5.cpp) 
-- Voorbeeld 6: [Honden6.cpp](../progs/Honden6.cpp) 
-- Voorbeeld 7: [Honden7.cpp](../progs/Honden7.cpp) 
-- Voorbeeld 8: [Honden8.cpp](../progs/Honden8.cpp) 
-- Voorbeeld 9: [Honden9.cpp](../progs/Honden9.cpp) 
+- Voorbeeld 1: [Honden1.cpp](../src/master/progs/Honden1.cpp) 
+- Voorbeeld 2: [Honden2.cpp](../src/master/progs/Honden2.cpp) 
+- Voorbeeld 3: [Honden3.cpp](../src/master/progs/Honden3.cpp) 
+- Voorbeeld 4: [Honden4.cpp](../src/master/progs/Honden4.cpp) 
+- Voorbeeld 5: [Honden5.cpp](../src/master/progs/Honden5.cpp) 
+- Voorbeeld 6: [Honden6.cpp](../src/master/progs/Honden6.cpp) 
+- Voorbeeld 7: [Honden7.cpp](../src/master/progs/Honden7.cpp) 
+- Voorbeeld 8: [Honden8.cpp](../src/master/progs/Honden8.cpp) 
+- Voorbeeld 9: [Honden9.cpp](../src/master/progs/Honden9.cpp) 

@@ -11,6 +11,6 @@ Er zijn twee versies van dit dictaat beschikbaar:
 
 De LaTeX source code van dit dictaat kun je vinden in het git-repository [https://github.com/HR-ELEKTRO/cppprog](https://github.com/HR-ELEKTRO/cppprog).
 
-Extra voorbeelden van overerving en polymorfisme vind je [hier](/wiki/Honden.md).
+Extra voorbeelden van overerving en polymorfisme vind je [hier](/HR-ELEKTRO/cppprog/wiki/Honden.md).
 
 Dit dictaat is zoals alle mensenwerk niet foutloos,  verbeteringen en suggesties zijn altijd welkom! Maak als je mij feedback wilt geven een [issue](https://github.com/HR-ELEKTRO/cppprog/issues) aan.

@@ -4,7 +4,7 @@
 
 Er zijn twee versies van dit dictaat beschikbaar:
 
-- [Dictaat_OPinCpp.pdf](hDictaat_OPinCpp.pdf) om dubbelzijdig af te drukken.
+- [Dictaat_OPinCpp.pdf](Dictaat_OPinCpp.pdf) om dubbelzijdig af te drukken.
 - [Dictaat_OPinCpp_ebook.pdf](Dictaat_OPinCpp_ebook.pdf) om online te bekijken of als ebook te lezen.
 
 ![Creative Commons-Licentie](by-nc-sa_3_0.png) Het dictaat *Objectgeoriënteerd Programmeren in C++* van [Harry Broeders](http://www.hc11.demon.nl/)  is in licentie gegeven volgens een [Creative Commons Naamsvermelding-NietCommercieel-GelijkDelen 3.0 Nederland-licentie](http://creativecommons.org/licenses/by-nc-sa/3.0/nl/). 

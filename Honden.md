@@ -2,7 +2,7 @@
 
 Op deze pagina vind je enkele extra voorbeelden over overerving en polymorfisme. Deze voorbeelden zijn bedoeld om je een beter begrip te geven van deze lastige onderwerpen. Deze voorbeelden zijn echter niet praktisch toepasbaar. Als je op zoek bent naar meer praktische voorbeelden uit de Elektrotechniek, zie dan [paragraaf 4.7](Dictaat_OPinCpp_ebook.pdf#section.4.7) en [paragraaf 4.8](Dictaat_OPinCpp_ebook.pdf#section.4.8) van het dictaat. 
 
-## [Voorbeeld 1](../src/master/progs/Honden1.cpp)
+## [Voorbeeld 1](../blob/master/progs/Honden1.cpp)
 
 Laten we eerst een eenvoudige UDT (User-defined Data Type) `Hond` definiëren:
 

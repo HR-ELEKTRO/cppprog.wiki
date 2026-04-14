@@ -852,7 +852,7 @@ void Sint_bernard::help() {
 
 Vragen: 
 
-* De uitvoer van [Honden9.cpp](../blob/master/progs/Honden9.cpp) wijkt een heel klein beetje af van de uitvoer van [Honden8.cpp](../blob/master/progs/Honden8.cpp). Verklaar dit verschil.
+* De uitvoer van [Honden9.cpp](../blob/master/progs/Honden9.cpp) wijkt een heel klein beetje af van de uitvoer van [Honden8.cpp](../blob/master/progs/Honden8.cpp). Het moment waarop de uitvoer `Vat met 0 borrels opgeruimd.` verschijnt, verschilt. Verklaar dit verschil.
 
 Als je nu vergeet om de class `Sint_bernard` een zelfgedefinieerde copy constructor en `operator=` te geven, dan krijg je tijdens het compileren een foutmelding. Dit is dus nog een reden om een smart pointer te prefereren boven een nacked pointer.
 
